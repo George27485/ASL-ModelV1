@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+venv310/
+
+# OS / IDE
+.DS_Store
+.idea/
+
+# Model artifacts / large files (keep out unless using LFS)
+*.keras
+*.h5
+*.joblib
+*.mp4
+*.mov
+
+# Logs / cache
+*.log
+
+
+# Virtual envs
+.venv/
+.venv310/
+venv/
+venv310/
